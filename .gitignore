@@ -1,0 +1,9 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Personal settings (stream URLs, tokens, devices) and logs
+config.json
+config.json.tmp
+*.log
